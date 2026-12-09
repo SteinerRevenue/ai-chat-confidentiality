@@ -1,0 +1,736 @@
+{
+ "criteria": [
+  [
+   "training",
+   "Training",
+   "Are your chats used to train the company's AI, and can you say no?"
+  ],
+  [
+   "retention",
+   "Retention",
+   "How long are your chats kept, and are they really gone when you delete them?"
+  ],
+  [
+   "review",
+   "Human review",
+   "Can staff or contractors read your chats?"
+  ],
+  [
+   "sharing",
+   "Sharing and ads",
+   "Are your chats shared with other companies or used for ads?"
+  ],
+  [
+   "legal",
+   "Legal demands",
+   "Will the company hand your chats to police, governments or the other side in a lawsuit, and will it tell you?"
+  ],
+  [
+   "holds",
+   "Legal holds",
+   "Can a lawsuit or legal duty keep your chats even after you delete them?"
+  ],
+  [
+   "encryption",
+   "Encryption",
+   "Are chats end-to-end encrypted, so the company itself cannot read them?"
+  ],
+  [
+   "private",
+   "Private mode",
+   "Is there a private or temporary mode, and what does it really do?"
+  ],
+  [
+   "location",
+   "Who holds it",
+   "Which company and which country's law control your data?"
+  ],
+  [
+   "rights",
+   "Your rights",
+   "Can you download and delete your data yourself?"
+  ]
+ ],
+ "tools": {
+  "ChatGPT": {
+   "maker": "OpenAI",
+   "sources": [
+    [
+     "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services",
+     "Help Center: how OpenAI handles data (updated Dec 2026)"
+    ],
+    [
+     "https://openai.com/en-GB/policies/us-privacy-policy/",
+     "US Privacy Policy (updated 10 Sep 2026)"
+    ],
+    [
+     "https://openai.com/index/response-to-nyt-data-demands/",
+     "Response to NYT data demands (updated 22 Oct 2025)"
+    ]
+   ],
+   "cells": {
+    "training": {
+     "r": "M",
+     "f": "Chats can be used to train models depending on your settings. You can switch it off in Data controls.",
+     "q": "depending on a user's settings, we may use the user's prompts, the model's responses",
+     "u": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
+    },
+    "retention": {
+     "r": "M",
+     "f": "Chats you delete are removed within 30 days, unless kept for security or legal reasons. No limit is stated for chats you keep.",
+     "q": "Cleared chats are deleted from our systems within 30 days",
+     "u": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
+    },
+    "review": {
+     "r": "X",
+     "f": "Yes. Authorised staff and outside service providers can access chats, including to improve models unless you opt out.",
+     "q": "A limited number of authorized OpenAI personnel, as well as trusted service providers",
+     "u": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
+    },
+    "sharing": {
+     "r": "M",
+     "f": "Not sold and not shared with advertisers. Data goes to affiliates and service providers. Free and Go users see personalised ads.",
+     "q": "OpenAI does not sell your data or share your ChatGPT conversations with advertisers.",
+     "u": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
+    },
+    "legal": {
+     "r": "X",
+     "f": "Shared with government authorities when the law requires. No promise to tell you.",
+     "q": "with government authorities, industry peers, or other third parties in compliance with the law",
+     "u": "https://openai.com/en-GB/policies/us-privacy-policy/"
+    },
+    "holds": {
+     "r": "X",
+     "f": "Yes. A court order in the New York Times lawsuit forced OpenAI to keep consumer chats, and some April to September 2025 data is still held.",
+     "q": "we will securely store limited historical April–September 2025 user data.",
+     "u": "https://openai.com/index/response-to-nyt-data-demands/"
+    },
+    "encryption": {
+     "r": "U",
+     "f": "No end-to-end encryption is claimed. Staff access to chats is described, so the company can read them.",
+     "q": "",
+     "u": ""
+    },
+    "private": {
+     "r": "M",
+     "f": "Temporary Chat stays out of history and training, but a copy can be kept up to 30 days.",
+     "q": "OpenAI may retain a copy for up to 30 days for safety purposes.",
+     "u": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
+    },
+    "location": {
+     "r": "I",
+     "f": "OpenAI OpCo LLC (US). OpenAI Ireland Limited for the EEA and Switzerland. Stored in the US and around the world.",
+     "q": "Content is stored on OpenAI systems and our trusted service providers' systems in the US and around the world.",
+     "u": "https://help.openai.com/en/articles/7039943-how-openai-handles-data-in-consumer-services"
+    },
+    "rights": {
+     "r": "P",
+     "f": "You can export and delete your data in settings or through the Privacy Portal.",
+     "q": "You can export your ChatGPT history and data",
+     "u": "https://openai.com/en-GB/policies/us-privacy-policy/"
+    }
+   }
+  },
+  "Claude": {
+   "maker": "Anthropic",
+   "sources": [
+    [
+     "https://anthropic.com/news/updates-to-our-consumer-terms",
+     "Updates to consumer terms (Aug 2025)"
+    ],
+    [
+     "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
+     "How long do you store my data (Jul 2026)"
+    ],
+    [
+     "https://privacy.claude.com/en/articles/10023555-how-do-you-use-personal-data-in-model-training",
+     "Model training (Mar 2026)"
+    ],
+    [
+     "https://privacy.claude.com/en/articles/10301952-updates-to-our-privacy-policy",
+     "Privacy policy updates (Jun 2026)"
+    ]
+   ],
+   "cells": {
+    "training": {
+     "r": "M",
+     "f": "Training is your choice in settings. Chats flagged for safety review can be used either way.",
+     "q": "We're now giving users the choice to allow their data to be used to improve Claude",
+     "u": "https://anthropic.com/news/updates-to-our-consumer-terms"
+    },
+    "retention": {
+     "r": "M",
+     "f": "30 days if you don't allow training. Up to 5 years, de-identified, if you do. Flagged chats up to 2 years.",
+     "q": "we may retain your data in a de-identified format for up to 5 years",
+     "u": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+    },
+    "review": {
+     "r": "U",
+     "f": "The pages describe automated filtering and analysis of flagged chats, but do not say whether people read them.",
+     "q": "",
+     "u": ""
+    },
+    "sharing": {
+     "r": "P",
+     "f": "Data is not sold and the product has no ads.",
+     "q": "We don't sell your data, Claude remains ad-free",
+     "u": "https://privacy.claude.com/en/articles/10301952-updates-to-our-privacy-policy"
+    },
+    "legal": {
+     "r": "U",
+     "f": "The pages say chats can be kept as required by law, but describe no process for legal demands and no promise to tell you.",
+     "q": "",
+     "u": ""
+    },
+    "holds": {
+     "r": "X",
+     "f": "Chats can be kept as the law requires or to resolve disputes.",
+     "q": "we may retain chats and coding sessions as required by law, to resolve disputes",
+     "u": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+    },
+    "encryption": {
+     "r": "U",
+     "f": "No end-to-end encryption is claimed.",
+     "q": "",
+     "u": ""
+    },
+    "private": {
+     "r": "M",
+     "f": "Incognito chats are never used for training. How long they are kept is not stated.",
+     "q": "Your Incognito chats are not used to improve Claude, even if you have enabled Model Improvement",
+     "u": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+    },
+    "location": {
+     "r": "U",
+     "f": "Anthropic PBC (US). Storage location is not stated in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "rights": {
+     "r": "M",
+     "f": "You can delete conversations any time. Export is not described in these pages, and the policy says rights are limited.",
+     "q": "You control your chats with Claude and can delete your conversations at any time",
+     "u": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+    }
+   }
+  },
+  "Gemini": {
+   "maker": "Google",
+   "sources": [
+    [
+     "https://support.google.com/gemini/answer/13594961?hl=en-GB",
+     "Gemini Apps Privacy Hub (updated 23 Nov 2026)"
+    ]
+   ],
+   "cells": {
+    "training": {
+     "r": "M",
+     "f": "Depends on your History setting. Temporary chats are never used for training. Settings do not stop Google making anonymised data from your chats.",
+     "q": "Your Gemini settings don't control processing of your chats to create anonymised data to improve Google services.",
+     "u": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+    },
+    "retention": {
+     "r": "X",
+     "f": "Kept 18 months by default. Even with History off, chats stay with your account for about two months.",
+     "q": "Your history is automatically deleted after 18 months.",
+     "u": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+    },
+    "review": {
+     "r": "X",
+     "f": "Yes. Human reviewers, including outside providers, read a subset of chats. Reviewed chats are kept up to 3 years and survive deleting your history.",
+     "q": "Reviewed chats are retained for up to three years.",
+     "u": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+    },
+    "sharing": {
+     "r": "P",
+     "f": "Not used for ads by default and not sold.",
+     "q": "By default, your Gemini Apps chats are not being used to show you ads.",
+     "u": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+    },
+    "legal": {
+     "r": "X",
+     "f": "Processed to meet legal process and enforceable government requests. No promise to tell you.",
+     "q": "to meet any applicable law, regulation, legal process or enforceable governmental request.",
+     "u": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+    },
+    "holds": {
+     "r": "X",
+     "f": "Some data is kept longer for legal purposes.",
+     "q": "We retain some data for longer when necessary for legitimate business or legal purposes.",
+     "u": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+    },
+    "encryption": {
+     "r": "U",
+     "f": "No end-to-end encryption is claimed in the parts of the page we could verify.",
+     "q": "",
+     "u": ""
+    },
+    "private": {
+     "r": "M",
+     "f": "Temporary chats are not used for training but are still kept about two months.",
+     "q": "Temporary chats and chats that you have when your History setting is off are retained with your account for around two months.",
+     "u": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+    },
+    "location": {
+     "r": "I",
+     "f": "Google Ireland Limited in the EEA and Switzerland, Google LLC (US) everywhere else.",
+     "q": "by Google Ireland Limited in the European Economic Area and Switzerland, and by Google LLC everywhere else.",
+     "u": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+    },
+    "rights": {
+     "r": "M",
+     "f": "You can delete chats and export through Google Takeout, but chats already reviewed by people are not deleted.",
+     "q": "You can also manually delete your Gemini Apps chats at any time.",
+     "u": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+    }
+   }
+  },
+  "Copilot": {
+   "maker": "Microsoft",
+   "note": "Microsoft's pages describe the older Copilot app. A new app became the default in August 2026.",
+   "sources": [
+    [
+     "https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot",
+     "Privacy FAQ for Microsoft Copilot (updated 1 Dec 2026)"
+    ],
+    [
+     "https://support.microsoft.com/en-US/microsoft-copilot/microsoft-copilot-privacy-controls",
+     "Copilot privacy controls (Aug 2026)"
+    ]
+   ],
+   "cells": {
+    "training": {
+     "r": "X",
+     "f": "On by default for signed-in users. Opting out only covers future chats.",
+     "q": "Opting out will exclude your future conversation activities from being used for training these AI models.",
+     "u": "https://support.microsoft.com/en-US/microsoft-copilot/microsoft-copilot-privacy-controls"
+    },
+    "retention": {
+     "r": "X",
+     "f": "Kept 18 months by default.",
+     "q": "By default, we store conversation activity for 18 months.",
+     "u": "https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot"
+    },
+    "review": {
+     "r": "X",
+     "f": "Yes, and you cannot opt out of human review.",
+     "q": "an opt-out of human review is not available.",
+     "u": "https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot"
+    },
+    "sharing": {
+     "r": "M",
+     "f": "Personalisation is on by default. Personalised ads are a separate setting.",
+     "q": "If personalization is available to you, it will be on by default.",
+     "u": "https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot"
+    },
+    "legal": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "holds": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "encryption": {
+     "r": "U",
+     "f": "No end-to-end encryption is claimed.",
+     "q": "",
+     "u": ""
+    },
+    "private": {
+     "r": "U",
+     "f": "No private mode is described. Signed-out use is not trained on.",
+     "q": "",
+     "u": ""
+    },
+    "location": {
+     "r": "U",
+     "f": "Microsoft. Storage location is not stated in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "rights": {
+     "r": "M",
+     "f": "You can delete chats and memory. Export is not described in these pages.",
+     "q": "To delete everything from memory in Copilot: Select your profile icon, then select Memory > Delete all Memory.",
+     "u": "https://support.microsoft.com/en-US/microsoft-copilot/microsoft-copilot-privacy-controls"
+    }
+   }
+  },
+  "Grok": {
+   "maker": "xAI",
+   "note": "xAI's privacy policy page could not be loaded. Findings come from the Consumer FAQ (May 2025).",
+   "sources": [
+    [
+     "https://x.ai/legal/faq",
+     "xAI Consumer FAQs (May 2025)"
+    ]
+   ],
+   "cells": {
+    "training": {
+     "r": "M",
+     "f": "Used for training unless you switch off Improve the model. Private Chat is excluded.",
+     "q": "You control whether your data is used for training Grok.",
+     "u": "https://x.ai/legal/faq"
+    },
+    "retention": {
+     "r": "M",
+     "f": "Deleted chats are removed within 30 days, unless kept for safety, security or legal reasons.",
+     "q": "conversations will be removed from our systems within 30 days",
+     "u": "https://x.ai/legal/faq"
+    },
+    "review": {
+     "r": "X",
+     "f": "Yes. Authorised staff may read conversations.",
+     "q": "A limited number of our authorized personnel may review your conversations with Grok",
+     "u": "https://x.ai/legal/faq"
+    },
+    "sharing": {
+     "r": "P",
+     "f": "Not sold or shared for marketing or ads.",
+     "q": "We do not sell your data or share it with third parties for marketing or advertising purposes.",
+     "u": "https://x.ai/legal/faq"
+    },
+    "legal": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "holds": {
+     "r": "X",
+     "f": "Can be kept for legal reasons even after deletion.",
+     "q": "we have to retain them for safety, security, or legal reasons",
+     "u": "https://x.ai/legal/faq"
+    },
+    "encryption": {
+     "r": "U",
+     "f": "No end-to-end encryption is claimed.",
+     "q": "",
+     "u": ""
+    },
+    "private": {
+     "r": "M",
+     "f": "Private Chat is excluded from training where available and deleted within 30 days.",
+     "q": "When using Private Chat, where available, your content and interactions are not used for model training.",
+     "u": "https://x.ai/legal/faq"
+    },
+    "location": {
+     "r": "I",
+     "f": "X.AI LLC, a US company separate from X Corp.",
+     "q": "X.AI LLC (\"xAI\") is a United States-based company",
+     "u": "https://x.ai/legal/faq"
+    },
+    "rights": {
+     "r": "P",
+     "f": "You can access, download and delete your data in settings.",
+     "q": "You are in control to access, download, and delete your data.",
+     "u": "https://x.ai/legal/faq"
+    }
+   }
+  },
+  "Perplexity": {
+   "maker": "Perplexity",
+   "sources": [
+    [
+     "https://perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
+     "Help Center: data collection"
+    ],
+    [
+     "https://hub-prod.perplexity.ai/hub/faq/what-data-does-perplexity-collect-about-me",
+     "FAQ: what data does Perplexity collect"
+    ]
+   ],
+   "cells": {
+    "training": {
+     "r": "X",
+     "f": "On by default. Switching it off does not remove data already collected.",
+     "q": "AI Data Retention is enabled by default.",
+     "u": "https://perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+    },
+    "retention": {
+     "r": "M",
+     "f": "Removed within 30 days of account deletion, per an older FAQ. Training data already collected stays.",
+     "q": "Previously collected training data cannot be deleted or removed.",
+     "u": "https://perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+    },
+    "review": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "sharing": {
+     "r": "P",
+     "f": "Shared only with service providers such as payment and support, or when the law requires.",
+     "q": "Information is only shared with trusted service providers (payment processors, customer support) or when required by law.",
+     "u": "https://perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+    },
+    "legal": {
+     "r": "X",
+     "f": "Shared when required by law. No process or promise to tell you.",
+     "q": "or when required by law.",
+     "u": "https://perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity"
+    },
+    "holds": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "encryption": {
+     "r": "U",
+     "f": "No end-to-end encryption is claimed.",
+     "q": "",
+     "u": ""
+    },
+    "private": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "location": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "rights": {
+     "r": "M",
+     "f": "You can delete your account or ask by email. Export is not described.",
+     "q": "you can request data deletion by emailing us at support@perplexity.ai.",
+     "u": "https://hub-prod.perplexity.ai/hub/faq/what-data-does-perplexity-collect-about-me"
+    }
+   }
+  },
+  "Le Chat": {
+   "maker": "Mistral AI",
+   "note": "Mistral's privacy policy names its products generally; Le Chat specifics are thin.",
+   "sources": [
+    [
+     "https://legal.mistral.ai/terms/privacy-policy",
+     "Privacy Policy (effective 3 Sep 2026)"
+    ],
+    [
+     "https://help.mistral.ai/en/articles/347559-how-does-le-chat-pro-handle-enterprise-privacy-and-incognito-modes",
+     "Help: Le Chat Pro privacy"
+    ]
+   ],
+   "cells": {
+    "training": {
+     "r": "X",
+     "f": "Your inputs and outputs are used for training unless you opt out.",
+     "q": "Your Input and Output, subject to your opt-out.",
+     "u": "https://legal.mistral.ai/terms/privacy-policy"
+    },
+    "retention": {
+     "r": "M",
+     "f": "Kept until you delete the conversation or account. Account data is kept 1 year after deletion.",
+     "q": "we keep your Input and Output until you delete your account or until you delete the conversation",
+     "u": "https://legal.mistral.ai/terms/privacy-policy"
+    },
+    "review": {
+     "r": "U",
+     "f": "Only general staff access 'to perform their jobs' is described.",
+     "q": "",
+     "u": ""
+    },
+    "sharing": {
+     "r": "M",
+     "f": "Shared with service providers, banks and advisers. No sale or targeted ads, though advertising is listed as a business purpose.",
+     "q": "We may share your personal data on a need-to-know basis with the following parties:",
+     "u": "https://legal.mistral.ai/terms/privacy-policy"
+    },
+    "legal": {
+     "r": "X",
+     "f": "Can be shared with courts and regulators. No promise to tell you.",
+     "q": "we may share data with competent courts, mediators, accountants, auditors, lawyers",
+     "u": "https://legal.mistral.ai/terms/privacy-policy"
+    },
+    "holds": {
+     "r": "X",
+     "f": "Can be kept longer for legal obligations or proceedings.",
+     "q": "we may keep your data longer to comply with our legal obligations and/or for legal proceedings",
+     "u": "https://legal.mistral.ai/terms/privacy-policy"
+    },
+    "encryption": {
+     "r": "U",
+     "f": "No end-to-end encryption is claimed.",
+     "q": "",
+     "u": ""
+    },
+    "private": {
+     "r": "U",
+     "f": "An opt-out is described, but no private mode.",
+     "q": "",
+     "u": ""
+    },
+    "location": {
+     "r": "I",
+     "f": "Mistral AI, a French company. EU processing, with non-EU providers in exceptional cases.",
+     "q": "Mistral AI is a French company incorporated in Paris",
+     "u": "https://legal.mistral.ai/terms/privacy-policy"
+    },
+    "rights": {
+     "r": "P",
+     "f": "You can export your data and delete your account yourself.",
+     "q": "We've introduced a user control which allows you to export your data at all times",
+     "u": "https://legal.mistral.ai/terms/privacy-policy"
+    }
+   }
+  },
+  "DeepSeek": {
+   "maker": "DeepSeek",
+   "sources": [
+    [
+     "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+     "Privacy Policy (updated 10 Feb 2026)"
+    ]
+   ],
+   "cells": {
+    "training": {
+     "r": "X",
+     "f": "Training is a stated purpose. You can object by request, not with a simple switch.",
+     "q": "to train and improve our technology, such as our machine learning models and algorithms",
+     "u": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+    },
+    "retention": {
+     "r": "X",
+     "f": "Kept as long as you have an account.",
+     "q": "we keep this Personal Data for as long as you have an account",
+     "u": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+    },
+    "review": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "sharing": {
+     "r": "M",
+     "f": "Shared within DeepSeek's corporate group, including for training. No targeted ads or sale.",
+     "q": "The Services are supported by certain entities within our corporate group.",
+     "u": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+    },
+    "legal": {
+     "r": "X",
+     "f": "Shared with authorities to comply with law, legal process or government requests.",
+     "q": "comply with applicable law, legal process or government requests",
+     "u": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+    },
+    "holds": {
+     "r": "X",
+     "f": "Kept for legal claims and to handle violations.",
+     "q": "for the exercise or defense of legal claims",
+     "u": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+    },
+    "encryption": {
+     "r": "U",
+     "f": "No end-to-end encryption is claimed.",
+     "q": "",
+     "u": ""
+    },
+    "private": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "location": {
+     "r": "I",
+     "f": "Stored in the People's Republic of China by Hangzhou DeepSeek Artificial Intelligence Co., Ltd.",
+     "q": "we directly collect, process and store your Personal Data in People's Republic of China.",
+     "u": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+    },
+    "rights": {
+     "r": "P",
+     "f": "Rights to a copy and deletion. Chat history can be deleted in settings.",
+     "q": "the right to receive a portable copy of Personal Data you've provided to us",
+     "u": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"
+    }
+   }
+  },
+  "Meta AI": {
+   "maker": "Meta",
+   "note": "Meta publishes no current dedicated page for Meta AI text chats that we could read. Sources are a 2023 announcement (updated 2025) and a 2025 voice notice.",
+   "sources": [
+    [
+     "https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/",
+     "Privacy Matters: generative AI features (2023, updated Nov 2025)"
+    ],
+    [
+     "https://www.meta.com/legal/quest/meta-ai-on-meta-quest-privacy-notice/",
+     "Meta AI on Meta Quest Privacy Notice (Oct 2025)"
+    ]
+   ],
+   "cells": {
+    "training": {
+     "r": "X",
+     "f": "Used to improve products. No opt-out is described for text chats.",
+     "q": "We use the information people share when interacting with our generative AI features",
+     "u": "https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/"
+    },
+    "retention": {
+     "r": "U",
+     "f": "No period stated for text chats. Voice transcripts are kept up to one year.",
+     "q": "",
+     "u": ""
+    },
+    "review": {
+     "r": "X",
+     "f": "Yes. Automated tools and people review interactions.",
+     "q": "We use automated technology and people to review interactions with our AI.",
+     "u": "https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/"
+    },
+    "sharing": {
+     "r": "M",
+     "f": "Some questions go to partners such as search providers. Chats are used to personalise responses.",
+     "q": "we may share certain questions you ask with trusted partners, such as search providers.",
+     "u": "https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/"
+    },
+    "legal": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "holds": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "encryption": {
+     "r": "U",
+     "f": "No end-to-end encryption is claimed for Meta AI chats.",
+     "q": "",
+     "u": ""
+    },
+    "private": {
+     "r": "U",
+     "f": "No private mode. You can wipe AI messages with /reset-ai.",
+     "q": "",
+     "u": ""
+    },
+    "location": {
+     "r": "U",
+     "f": "Not found in the pages we read.",
+     "q": "",
+     "u": ""
+    },
+    "rights": {
+     "r": "M",
+     "f": "You can delete AI messages with /reset-ai and export voice data.",
+     "q": "you can delete your AI messages by typing \"/reset-ai\" in a conversation.",
+     "u": "https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/"
+    }
+   }
+  }
+ },
+ "read": "8 to 9 December 2026"
+}
