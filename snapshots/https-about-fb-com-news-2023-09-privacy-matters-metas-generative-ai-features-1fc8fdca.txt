@@ -1,0 +1,426 @@
+Privacy Matters: Meta’s Generative AI Features
+Skip to content
+Viewing this site in
+English
+Portugese
+German
+French
+Japanese
+Korean
+Spanish (LTAM)
+Spanish (ES)
+Você está visualizando este site em
+Inglês
+Português
+Alemão
+Francês
+Japonês
+Coreano
+Espanhol (LTAM)
+Espanhol (ES)
+Diese Seite anzeigen auf
+Englisch
+Portugiesisch
+Deutsch
+Französisch
+Japanisch
+Koreanisch
+Spanisch (LTAM)
+Spanisch (ES)
+Vous consultez ce site en
+Anglais
+Portugais
+Allemand
+Français
+Japonais
+Coréen
+Espagnol (LTAM)
+Espagnol (ES)
+このサイトを次の言語で表示
+英語
+ポルトガル語
+ドイツ語
+フランス語
+日本語
+韓国語
+スペイン語 (LTAM)
+スペイン語 (ES)
+다음 언어로 표시 중
+영어
+포르투갈어
+독일어
+프랑스어
+일본어
+한국어
+스페인어 (LTAM)
+스페인어 (ES)
+Este sitio se está viendo en
+Inglés
+Portugués
+Alemán
+Francés
+Japonés
+Coreano
+Español (LTAM)
+Español (ES)
+Este sitio se está viendo en
+Inglés
+Portugués
+Alemán
+Francés
+Japonés
+Coreano
+Español (LTAM)
+Español (ES)
+Meta
+AI glasses
+Menu
+Menu
+Back
+Meta Quest
+Menu
+Menu
+Back
+Explore Meta
+Menu
+Menu
+Back
+Support
+Help Center
+Newsroom
+Explore
+Meta Glasses
+Ray-Ban Meta
+Oakley Meta
+Meta Ray-Ban Display
+About AI glasses
+Compare glasses
+Shop
+Shop all glasses
+Certified refurbished
+Prescription
+Explore
+Meta Glasses
+Ray-Ban Meta
+Oakley Meta
+Meta Ray-Ban Display
+About AI glasses
+Compare glasses
+Shop
+Shop all glasses
+Certified refurbished
+Prescription
+Meta Glasses
+Adventurer
+Meta Glasses
+Starfire Kylie Edition
+Ray-Ban Meta
+Wayfarer (Gen 2)
+Meta Quest
+Meta Quest overview
+Meta Quest 3s
+Meta Quest 3
+Compare devices
+Accessories
+Accessories
+Play now. Pay later.
+Meta Warranty Plus
+Gift Cards
+Work products overview
+Virtual reality headsets
+Meta Horizon Workrooms
+Workplace
+Learn about all technologies
+Meta Quest
+Meta Quest overview
+Meta Quest 3s
+Meta Quest 3
+Compare devices
+Accessories
+Accessories
+Play now. Pay later.
+Meta Warranty Plus
+Gift Cards
+Shop Meta Quest 3
+Shop Meta Quest 3s
+Learn about all technologies
+Apps
+Facebook
+Messenger
+Instagram
+WhatsApp
+Meta Horizon
+Threads
+Services
+Meta AI
+AI Studio
+Llama
+Meta Pay
+Meta Verified
+Community
+About Meta
+Businesses
+Creators
+Developers
+Educators
+Researchers
+Learn about Meta
+Businesses
+Creators
+Developers
+Careers
+Investors
+Media
+Researchers
+Engineers
+Government, Politics & Advocacy
+Nonprofits
+Educators
+Store and Device Help Centers
+Find order
+Meta Quest and Quest Pro
+AI Glasses
+Meta Portal
+Meta Help Center
+Accounts Center
+Meta Pay
+Policies
+Connected Experiences
+Store and Device Help Centers
+Find order
+Meta Quest and Quest Pro
+AI Glasses
+Meta Portal
+Meta Help Center
+Accounts Center
+Meta Pay
+Policies
+Connected Experiences
+App Help Centers
+Meta Horizon
+Facebook
+Messenger
+Instagram
+WhatsApp
+Workplace
+Search
+Clear
+see all results for
+Close tray
+Technologies
+Menu
+Menu
+Back
+Product News
+Innovation
+Public Policy
+Youth Well-Being
+Privacy
+Security
+Search News
+Clear
+see all results for
+AI
+Facebook
+Instagram
+Messenger
+Meta Quest
+Threads
+WhatsApp
+AI Glasses
+Back to Newsroom
+Meta
+Privacy Matters: Meta’s Generative AI Features
+September 27, 2023 June 8, 2026
+By Mike Clark, Director of Product Management
+Listen to Article 10 Pause 10 0.25× 0.5× 1× 1.25× 1.5× 2×
+Takeaways
+We included important privacy safeguards in our new generative AI features to protect people’s information and help them understand how the features work.
+Our generative AI features go through a rigorous internal privacy review that helps ensure we’re using people’s data responsibly while building better experiences for connection and expression.
+We’re launching a Generative AI Privacy Guide and other transparency resources for people to understand how we built our AI models, how our AI features work, and what controls and data privacy rights they have.
+Today, we’re launching new generative AI features , and like other Meta products, we took steps to protect your privacy and offer greater transparency as we built these exciting new features. We developed privacy mitigations through our privacy review process and external engagements, and below are some helpful details on how we’ve trained our models, how interacting with our conversational AIs is different from interacting with friends or family, and where you can find more information about your privacy and our new generative AI features.
+How do we train our generative AI models in a way that respects people’s privacy?
+Earlier this year, we released our large language model, Llama 2 , for academic and commercial purposes, and we shared specific details on how we trained the foundational models, which didn’t include Meta user data. The consumer generative AI features we launched today leverage the work we did to build our large language model, and we included additional privacy safeguards and integrity mitigations as we built new models and used information from our products and services.
+Generative AI models take a large amount of data to effectively train, so a combination of sources are used for training, including information that’s publicly available online, licensed data and information from Meta’s products and services. For publicly available online information, we filtered the dataset to exclude certain websites that commonly share personal information. Publicly shared posts from Instagram and Facebook – including photos and text – were part of the data used to train the generative AI models underlying the features we announced at Connect. We didn’t train these models using people’s private posts. We also do not use the content of your private messages with friends and family to train our AIs, unless you or someone in the chat chooses to share those messages with our AIs. ( Updated on November 21, 2025 at 1:15PM PT to clarify that people can share messages with our AI features, and we may train our AIs on messages that people choose to share with our AI features.) We may use the data from your use of AI stickers, such as your searches for a sticker to use in a chat, to improve our AI sticker models.
+We use the information people share when interacting with our generative AI features, such as Meta AI or businesses who use generative AI, to improve our products and for other purposes. You can read more about the data we collect and how we use your information in our new Privacy Guide , the Meta AI Terms of Service and our Privacy Policy .
+What happens with the information I send the generative AI features?
+The AIs may retain and use information you share in a chat to provide more personalized responses or relevant information in that conversation, and we may share certain questions you ask with trusted partners, such as search providers, to give you more relevant, accurate, and up-to-date responses.
+It’s important to know that we train and tune our generative AI models to limit the possibility of private information that you may share with generative AI features from appearing in responses to other people. We use automated technology and people to review interactions with our AI so we can, among other things, reduce the likelihood that models’ outputs would include someone’s personal information as well as improve model performance.
+To give you more control , we’ve built in commands that allow you to delete information shared in any chat with an AI across Messenger, Instagram, or WhatsApp. For example you can delete your AI messages by typing “/reset-ai” in a conversation. Using a generative AI feature provided by Meta does not link your WhatsApp account information to your account information on Facebook, Instagram, or any other apps provided by Meta.
+As Meta AI works today, it cannot be brought into the chat by Meta in WhatsApp, Instagram or Messenger, and can’t message you or your group first. In group chats with friends and family where someone asks Meta AI to join, this conversational AI only reads messages that invoke “@Meta AI” or messages where a reply invokes “@Meta AI.” Meta AI does not access other messages in the chat.
+Where can I find more information about Meta’s generative AI features?
+We built transparency into people’s interactions with our generative AI features and developed educational materials on generative AI and privacy. We crafted an introductory, in-product experience to help people understand generative AI features when they first engage with them. This includes setting expectations around the limitations of our generative AI features and offering links to additional, helpful information for those who want to learn more. For example, we let people know that our generative AI models may not have the most complete or recent information.
+We also provide some in-product transparency tools that help people understand when someone is interacting with or seeing content created by our generative AI features. For example, photorealistic images created by Meta’s generative AI features include visual watermarks to make it clear that the image has been created with AI. We’ve published Help Center articles to help you understand how to interact with our generative AI features.
+Our Newsroom post on building generative AI responsibly provides more detail on other safety measures for the generative AI features we’re launching at Connect. We also developed two Generative AI System Cards that can be found on Meta’s AI website and a transparency resource that provides more details on our generative AI model and features.
+We have a responsibility to protect your privacy and have teams dedicated to this work for everything we build. Alongside industry peers, we’re participating in the Partnership on AI’s Synthetic Media Framework and we have signed onto the White House’s voluntary commitments for AI. These collaborations and our ongoing work with experts, policymakers, advocates and more help us improve the experiences of people interacting with our generative AI features. We’ll continue to build on these efforts and integrate additional privacy safeguards as we improve our generative AI technologies.
+Categories
+:
+Data and Privacy
+Meta
+Public Policy
+Tags:
+Privacy Matters
+DOWNLOAD ALL IMAGES
+Share this article
+Recent News
+Helping Older Adults Stay Safe From Scams
+Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents
+Introducing Scam Alert on WhatsApp
+Learn How to Make Your Posts Go Further on Threads
+Related News
+Meta
+How Meta Is Supporting US National Security With AI
+September 23, 2025 September 23, 2025
+Meta
+Infrastructure Explained: Compute Power
+June 10, 2026 June 16, 2026
+Follow Meta Newsroom
+Press Resources
+press@meta.com
+Media Gallery
+Facebook
+Meta Store
+Ray-Ban Meta glasses
+Oakley Meta glasses
+Meta Quest
+Accessories
+Apps and games
+Meta Quest gift cards
+Refurbished Meta Quest 3
+Refurbished Meta Quest 3S
+Refurbished Ray-Ban Meta glasses
+More from Ray-Ban
+Meta Quest: Play now. Pay later.
+Meta Warranty Plus
+Meta for Work
+Meta for Education
+Meta Quest referrals
+Education discount
+Blog
+Store support and legal
+Meta Help Center
+Order status
+Returns
+Find a product demo
+Authorized retailers
+Legal
+Terms of sale
+Meta Quest safety center
+Community
+Creators
+Developers
+Businesses
+Non-profits
+VR for Good
+Download SDKs
+Made for Meta partner program
+Our actions
+Data and privacy
+Responsible business practices
+Elections
+About us
+About Meta
+Careers
+Media gallery
+Brand resources
+For investors
+Newsroom
+Site terms and policies
+Community standards
+Privacy policy
+Terms
+Cookie policy
+App support
+Shop Meta Quest
+Refurbished Meta Quest 2
+VR for Good
+Forums
+Referrals
+Blog
+Creators
+Download SDKs
+Developers
+Made for Meta partner program
+Meta Quest health & safety information
+Meta Quest safety center
+VR for work
+Facebook
+Skip footer menu
+Skip footer menu
+Meta Store
+Ray-Ban Meta glasses
+Oakley Meta glasses
+Meta Quest
+Accessories
+Apps and games
+Meta Quest gift cards
+Refurbished Meta Quest 3
+Refurbished Meta Quest 3S
+Refurbished Ray-Ban Meta glasses
+More from Ray-Ban
+Meta Quest: Play now. Pay later.
+Meta Warranty Plus
+Meta for Work
+Meta for Education
+Meta Quest referrals
+Education discount
+Blog
+Store support and legal
+Meta Help Center
+Order status
+Returns
+Find a product demo
+Authorized retailers
+Legal
+Terms of sale
+Meta Quest safety center
+Community
+Creators
+Developers
+Businesses
+Non-profits
+VR for Good
+Download SDKs
+Made for Meta partner program
+Our actions
+Data and privacy
+Responsible business practices
+Elections
+About us
+About Meta
+Careers
+Media gallery
+Brand resources
+For investors
+Newsroom
+Site terms and policies
+Community standards
+Privacy policy
+Terms
+Cookie policy
+App support
+Facebook Help Center
+Messenger Help Center
+Instagram Help Center
+WhatsApp Help Center
+Workplace Help Center
+Meta Verified
+© 2026 Meta
+Community Standards
+Data Policy
+Terms
+Cookie policy
+* > span:first-child">
+United States (English)
+Brazil (Português)
+Germany (Deutsch)
+France (Français)
+Japan (日本語)
+Korea (한국어)
+Latin America (Español)
+Spain (Español)
+Canada (English)
+EMEA (English)
+India (English)
+To help personalize content, tailor and measure ads, and provide a safer experience, we use cookies. By clicking or navigating the site, you agree to allow our collection of information on and off Facebook through cookies. Learn more, including about available controls: Cookie Policy
+I Agree
