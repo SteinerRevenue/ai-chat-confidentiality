@@ -1,12 +1,13 @@
 How OpenAI handles data in consumer services | OpenAI Help Center
-OpenAI Support
+OpenAI Support Language English
+Login
 All Collections
 Privacy and policies
 General FAQ
 How OpenAI handles data in consumer services
 How OpenAI handles data in consumer services
 Learn how OpenAI uses, shares, and protects data from ChatGPT and other consumer services and how to manage your privacy choices.
-Updated: 17 hours ago
+Updated: 6 days ago
 Overview
 OpenAI provides controls to help you manage how data from ChatGPT and other consumer services is used. Available options include model-improvement settings, memory controls, temporary chat, account deletion, and privacy requests.
 Your plan, account type, and workspace settings determine which controls are available. OpenAI handles business and managed-workspace data differently from data in personal consumer accounts.

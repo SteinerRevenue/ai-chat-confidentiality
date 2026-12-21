@@ -14,22 +14,10 @@ Company
 Foundation (opens in a new window)
 Try ChatGPT (opens in a new window) Log in
 OpenAI Select language
-…
+Select language English (United States) العربية አማርኛ հայերեն বাংলা bosanski български မြန်မာ català hrvatski čeština dansk Nederlands eesti فارسی suomi français (Canada) français (France) ქართული Deutsch Ελληνικά ગુજરાતી हिन्दी magyar íslenska Indonesia Gaeilge italiano 日本語 ಕನ್ನಡ қазақ тілі 한국어 latviešu lietuvių македонски മലയാളം Malti मराठी монгол norsk bokmål polski português (Brasil) português (Portugal) română русский slovenčina slovenščina српски Soomaali español (Latinoamérica) español (España) Kiswahili svenska Filipino தமிழ் తెలుగు ไทย Türkçe українська اردو Tiếng Việt 中文 (中国) 中文 (台灣) 中文 (中國香港特別行政區)
 Updated: 10 September 2026
 US privacy policy
-1. Personal Data we collect 1. Personal Data we collect
-2. How we use Personal Data
-3. Disclosure of Personal Data
-4. Retention
-5. Data controls
-6. Your rights
-7. Children
-8. Security
-9. Additional U.S. state disclosures
-10. Changes to the privacy policy
-11. Data controller
-12. How to contact us
-13. Useful resources
+1. Personal Data we collect
 1. Personal Data we collect
 2. How we use Personal Data
 3. Disclosure of Personal Data
@@ -185,51 +173,62 @@ Privacy Portal ⁠ (opens in a new window)
 Memories FAQ ⁠ (opens in a new window)
 Voice Mode FAQ ⁠ (opens in a new window)
 Health Privacy Notice ⁠
-Our research Index
+Our research Our research
+Index
 Overview
 Economic Research
-Latest advancements GPT-6.3 Astra
+Latest advancements Latest advancements
+GPT-6.3 Astra
 GPT-6.2
 GPT-6.1 Sol
 GPT-6 Astra
-Safety Deployment Safety (opens in a new window)
+Safety Safety
+Deployment Safety (opens in a new window)
 Teams
 Trust & Transparency
-Products For Enterprises (opens in a new window)
+Products Products
+For Enterprises (opens in a new window)
 For Teams (opens in a new window)
 For Enterprises (opens in a new window)
 ChatGPT for Education (opens in a new window)
 Codex
 Dots (opens in a new window)
 Release Notes
-API Platform overview
+API API
+Platform overview
 API login (opens in a new window)
 Documentation (opens in a new window)
-Business Overview
+Business Business
+Overview
 Solutions
 Resources
 Plugins
 Customer Stories
 Partner Network
 Contact Sales
-Developers Plugins (opens in a new window)
+Developers Developers
+Plugins (opens in a new window)
 Models (opens in a new window)
 Docs (opens in a new window)
 Resources (opens in a new window)
 Developer Forum (opens in a new window)
-Company About us
+Company Company
+About us
 Our Charter
 Careers
 News
-Support Help Center (opens in a new window)
+Support Support
+Help Center (opens in a new window)
 OpenAI Status (opens in a new window)
-Explore more Stories
+Explore more Explore more
+Stories
 Academy
 Supply Co.
 Livestreams
 Podcast
 RSS
-Terms & policies Terms of Use
+Terms & policies Terms & policies
+Terms of Use
 Privacy policy
 Other policies
 (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window)

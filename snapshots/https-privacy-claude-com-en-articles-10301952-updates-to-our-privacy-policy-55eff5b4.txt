@@ -7,7 +7,7 @@ Consumers
 Policies & Terms of Service
 Updates to our Privacy Policy
 Updates to our Privacy Policy
-Updated this week
+Updated over a week ago
 Table of contents
 At Anthropic, we regularly review and update our Privacy Policy to better protect and inform you. As our products evolve we will keep you informed of the changes here.
 Summary of changes to our Privacy Policy, effective December 10, 2026
@@ -67,10 +67,10 @@ March 4, 2024
 July 8, 2023
 Related Articles
 How do you use personal data in model training?
-Does Anthropic Act as a Data Processor or Controller?
 Updates to our Acceptable Use Policy (now “Usage Policy”), Consumer Terms of Service, and Privacy Policy
 How Do You Use Personal Data in Model Training?
 Supplemental Anthropic Interviewer Privacy Policy
+Privacy rights requests relating to Anthropic’s training data
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Product

@@ -42,7 +42,7 @@ Is my data used for model training?
 How do you use personal data in model training?
 How long do you store my data?
 Is my data used for model training?
-Privacy rights requests relating to Anthropic’s training data
+How do I change my model improvement privacy settings?
 Did this answer your question? Disappointed Reaction 😞 Neutral Reaction 😐 Smiley Reaction 😃
 Table of contents
 Product
